@@ -1,0 +1,12 @@
+.idea*
+*/.DS_Store
+*__pycache__*
+*.pyc
+/demo/
+/strategy_train_env/data/
+/data/
+/strategy_train_env/saved_model/
+# 忽略所有位置的data文件夹
+**/data/
+# 忽略所有位置的csv文件
+**/*.csv
